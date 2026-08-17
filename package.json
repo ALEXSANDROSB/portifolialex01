@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-alexsandro",
+  "version": "1.0.0",
+  "description": "Pagina de apresentacao como portfolio do programador Alexsandro de Sousa Barbosa",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
